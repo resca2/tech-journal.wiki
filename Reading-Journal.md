@@ -1,4 +1,4 @@
-9/3/2023
+----9/3/2023
 - The decimal system uses 8 digits, or decimal places. Each decimal place is valued to 2 instead of 10, and each decimal increase means the 2 is multiplied. Each decimal place consists of a 1 or a 0, true or false. If a decimal place holds a 1, then the value of it = true. There are 8 digits, and the maximum value that can be represented within this system is 256.
 - Hexadecimal system uses numbers 1-9 and then for any numbers past that, letters A-Z. Past that, larger numbers can  be represented by a string of letters and numbers.
 - Negative values can be represented in decimal if a computer uses two’s complement encoding. This makes the most significant bit, the one that holds the most value, the sign bit. When the sign bit is 1, its value becomes negative. When it is 0, it is positive.
