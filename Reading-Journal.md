@@ -3,4 +3,4 @@
 - Hexadecimal system uses numbers 1-9 and then for any numbers past that, letters A-Z. Past that, larger numbers can  be represented by a string of letters and numbers.
 - Negative values can be represented in decimal if a computer uses two’s complement encoding. This makes the most significant bit, the one that holds the most value, the sign bit. When the sign bit is 1, its value becomes negative. When it is 0, it is positive.
 - The 8 bit system is the base, but there is also 16-bit, 32-bit, 64-bit. A number from a bit system can easily be converted to a system with more digits, with the zero extension. All this means is that 0s are added to the left of the decimal number. 1011 can be converted to 16 bit by adding 12 zeros to the left of it. 
-....
+
