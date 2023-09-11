@@ -7,4 +7,6 @@
 
 9/11/2023 Chapter 3
 -----
+- Processor determines power of computer. Also known as CPU, central processing unit. Is apart of the motherboard, executes instructions, performs calculations, and coordinates input/output operations. Processor speed is measured in gigahertz (GHz), a measurement of cycles per second. 1 Hertz= 1 Cycle.
+- Buses are electronic lines used to move 1s and 0s. Lines inside CPU are internal data bus, or system bus.
 - 
