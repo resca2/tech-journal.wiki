@@ -8,5 +8,9 @@
 9/11/2023 Chapter 3
 -----
 - Processor determines power of computer. Also known as CPU, central processing unit. Is apart of the motherboard, executes instructions, performs calculations, and coordinates input/output operations. Processor speed is measured in gigahertz (GHz), a measurement of cycles per second. 1 Hertz= 1 Cycle.
-- Buses are electronic lines used to move 1s and 0s. Lines inside CPU are internal data bus, or system bus.
-- 
+- Buses are electronic lines used to move 1s and 0s. Lines inside CPU are internal data bus, or system bus. For CPU to communicate with devices outside of itself, an external data bus is used. Most nowadays use 64-bit and 128-bit processors.
+- ALU unit- does all calculations and comparison logic for the computer.
+- Cache memory is a fast type of memory. RAM is separate from cache, holds more memory, and is slightly slower. L1 cache is integrated into the processor, L2 cache is in processor packaging, but not part of CPU, and L3 cache is usually in more powerful processors and can be located in CPU housing or motherboard.
+- Clocking- motherboard generates clock signal used to control transfer of data to and from processor. Can be represented as a sine wave. Current tech allows data to be sent through 4 times for every clock cycle.
+- GPU- graphics processing unit. Used for visual performance. Computer system can have more than one GPU. AMD provides info on computer cores; each CPU or GPU adds another computer core to the count.
+- CPU cooling methods: heat sink- a block of metal bars attached to top of processor or other motherboard components, provides an open space for head to go through before being blown out by fans. fans- can be attached to processor, beside processor, and in the case. thermal paste/thermal pad- paste is applied to top of processor before heat sink is attached. thermal pad provides uniform heat dispersion. liquid cooling- liquid is circulated through system, including heat sink, liquid is heated by processor and brought to back
