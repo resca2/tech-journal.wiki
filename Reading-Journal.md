@@ -18,3 +18,10 @@
 
 9/18/23 Memory
 ----
+- two main types of memory: RAM (Random Access Memory) and ROM (read-only memory)
+- ROM- cannot be changed, nonvolatile (data stays when power is removed). found on adapters
+- two major types of RAM: 
+- dynamic ram (DRAM), slower than SRAM, less expensive. 1s and 0s within DRAM chip must be periodically rewritten to the memory chip through process of refreshing. refreshing happens while other processes occur, making it slower than the SRAM 
+- static ram (SRAM), aka cache memory. holds most frequently used data for quick access.
+- planning the memory installation- determine supported features, determine how much memory is needed, determine how many of each memory module is neede, research prices
+- chipset determines 
