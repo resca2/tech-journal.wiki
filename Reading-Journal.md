@@ -49,5 +49,7 @@ SSD Overview:
 - hybrid SSD/solid state hybrid drive(SSHD) combines hard drive and SSD. lower cost than regular SSD
 
 Hard drive Interfaces Overview:
-- 
+- interface- set of rules for operation
+- integrated drive electronics (IDE)- most common hard drive interface in home and office computers
+- AT Attachment(ATA)/ Enhanced IDE(EIDE)- most common in network servers
 
