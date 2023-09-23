@@ -35,4 +35,19 @@ Storage devices overview:
 
 Hard Drive Overview:
 - internal hard drives are in every computer, and external drives are such as USB and Flash drives which can be connected to the computer
+- a hard drive can be placed in an external enclosure which can include a cooling fan/dust filter, and can be attached to a computer port
+
+SSD Overview:
+- SSD- storage device that uses DRAM (older ones) or nonvolatile flash memory (newer ones). are much more expensive than hard drives
+- has no moving parts, therefore much less hard drive failure
+- low-heat production, reliable, quiet, secure, long-lasting, fast
+- installed in computers as internal and external units
+- writes data by doing erase operation, moving data to other location, and writing info to memory
+- write amplification- minimum amount of memory storage space affected by write request
+- wear leveling- erases and writes data using all memory blocks instead of same memory blocks repeatedly
+- SSD uses NAND structure- 1 bit indicates no data stored in particular location
+- hybrid SSD/solid state hybrid drive(SSHD) combines hard drive and SSD. lower cost than regular SSD
+
+Hard drive Interfaces Overview:
+- 
 
