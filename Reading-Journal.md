@@ -65,7 +65,7 @@ Fault Tolerance:
 - redundant array of independent disks (RAID)- allows reading and writing to multiple hard drives
 - software RAID is configured through Windows or software provided by RAID manufacturer. can be implemented with flash cache modules (FCM) and traditional mechanical drive
 
-- RAID levels:
+RAID levels-
 - 0: disk stripping- data alternately written on tow or more hard drives. does not protect data when hard drive fails. fastest read and write performance
 - 1: aka disk mirroring or disk duplexing. protects against hard drive failure. uses two or more hard drives and disk controller. same data is written to 2 drives, if one drive fails system continues to work. disk duplexing is similar except 2 controllers are used. slightly degraded performance
 - 0+1: aka RAID 01. striped set and mirrored set combined. four hard drives minimum, even number of disks. creates second striped set to mirror primary striped set of disks. reads from drive quickly, writes slightly slower
