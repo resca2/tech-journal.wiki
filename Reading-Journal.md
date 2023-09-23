@@ -46,10 +46,11 @@ SSD Overview:
 - write amplification- minimum amount of memory storage space affected by write request
 - wear leveling- erases and writes data using all memory blocks instead of same memory blocks repeatedly
 - SSD uses NAND structure- 1 bit indicates no data stored in particular location
-- hybrid SSD/solid state hybrid drive(SSHD) combines hard drive and SSD. lower cost than regular SSD
+- hybrid SSD/solid state hybrid drive (SSHD)- combines hard drive and SSD. lower cost than regular SSD
 
 Hard drive Interfaces Overview:
 - interface- set of rules for operation
-- integrated drive electronics (IDE)- most common hard drive interface in home and office computers
-- AT Attachment(ATA)/ Enhanced IDE(EIDE)- most common in network servers
+- integrated drive electronics (IDE)- also known as AT Attachment(ATA) or Enhanced IDE (EIDE). most common hard drive interface in home and office computers
+- Small Computer System Interface (SCSI)- most common in network servers
+- 
 
