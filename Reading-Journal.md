@@ -34,5 +34,5 @@ Storage devices overview:
 - data can be stored in "the cloud", which means it is stored through the internet on large servers
 
 Hard Drive Overview:
-- 
+- internal hard drives are in every computer, and external drives are such as USB and Flash drives which can be connected to the computer
 
