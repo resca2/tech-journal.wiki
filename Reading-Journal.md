@@ -25,3 +25,13 @@
 - static ram (SRAM), aka cache memory. holds most frequently used data for quick access.
 - planning the memory installation- determine supported features, determine how much memory is needed, determine how many of each memory module is neede, research prices
 - chipset determines ram capacity
+
+9/23/23 Storage
+----
+Storage devices overview: 
+- Examples of computer storage include optical media, flash media, and magnetic media such as hard drives
+- they store data such as photos, PDFs, movies, documents, and spreadsheets
+- data can be stored in "the cloud", which means it is stored through the internet on large servers
+Hard Drive Overview:
+- 
+
