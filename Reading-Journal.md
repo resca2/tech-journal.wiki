@@ -23,7 +23,7 @@
 - two major types of RAM: 
 - dynamic ram (DRAM), slower than SRAM, less expensive. 1s and 0s within DRAM chip must be periodically rewritten to the memory chip through process of refreshing. refreshing happens while other processes occur, making it slower than the SRAM 
 - static ram (SRAM), aka cache memory. holds most frequently used data for quick access.
-- planning the memory installation- determine supported features, determine how much memory is needed, determine how many of each memory module is neede, research prices
+- planning the memory installation- determine supported features, determine how much memory is needed, determine how many of each memory module is needed, research prices
 - chipset determines ram capacity
 
 9/23/23 Storage
@@ -46,11 +46,20 @@ SSD Overview:
 - write amplification- minimum amount of memory storage space affected by write request
 - wear leveling- erases and writes data using all memory blocks instead of same memory blocks repeatedly
 - SSD uses NAND structure- 1 bit indicates no data stored in particular location
-- hybrid SSD/solid state hybrid drive (SSHD)- combines hard drive and SSD. lower cost than regular SSD
+- hybrid SSD/solid-state hybrid drive (SSHD)- combines hard drive and SSD. lower cost than regular SSD
 
-Hard drive Interfaces Overview:
+Hard Drive Interfaces Overview:
 - interface- set of rules for operation
 - integrated drive electronics (IDE)- also known as AT Attachment(ATA) or Enhanced IDE (EIDE). most common hard drive interface in home and office computers
 - Small Computer System Interface (SCSI)- most common in network servers
-- 
+- both IDE and SCSI have a serial architecture. ATA device is known as Serial ATA (SATA) and SCSI serial device is known as Serial Attached SCSI (SAS) device
+- SATA in laptops is replaced by M.2 connector to allow attaching modules of varying sizes
+
+Hard Drive Preparation Overview:
+- cluster- 
+- sector-
+- cylinder- 
+
+Fault Tolerance:
+
 
