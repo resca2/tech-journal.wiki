@@ -100,8 +100,13 @@ The TCP/IP Model-
 - Internet Layer includes devices like routers, and network includes switches, wireless bridges, hubs, cables, and connectors
 
 Network Addressing-
-- two types- 
+- MAC address (OSI layer 2) is a 48 bit translated into hexadecimal- first 24 bits represent manufacturer
+- IP address (OSI layer 3). IPv6, and IPv4 which is the most common and is 32 bits, in dotted decimal notation
+- IPv4 has 5 class groups, A-E. A, B, and C are used by network devices, D are used for multicasting, and E are for experimentation. Can determine class group by first octet (number) of IP address. A (0-127), B (128-191), C (192-223).
 
 More IPv4 Addressing-
+- two parts of Ip address: network and host. Network number represents which network the computer is on. Host address represents the specific computer on the network
+- the number of network bits depends on the class. Class A: one octet(8 bits). Class B: two octets(16 bits). Class C: three octets(24 bits). The remaining bits are the host address.
+- the subnet mask is a number that a computer used to determine which part of the IP is the network and which is the host. Class A has the subnet mask 255.0.0.0, Class B is 255.255.0.0, and Class C is 255.255.255.0
 
 Network Troubleshooting-
