@@ -109,4 +109,17 @@ More IPv4 Addressing-
 - the number of network bits depends on the class. Class A: one octet(8 bits). Class B: two octets(16 bits). Class C: three octets(24 bits). The remaining bits are the host address.
 - the subnet mask is a number that a computer used to determine which part of the IP is the network and which is the host. Class A has the subnet mask 255.0.0.0, Class B is 255.255.0.0, and Class C is 255.255.255.0
 
-Network Troubleshooting-
+Questions:
+1) How would you classify Champlain's network (for example, is it a PAN, LAN, or WAN)? Justify your answer.
+
+Champlain uses a LAN, because all of the computers are on different networks depending on the building but are connected altogether and can ping each other.
+
+2) Between the OSI and TCP/IP Model, which one seems more useful for describing networks? Justify your answer.
+
+I think the OSI is easier to understand for learning purposes and for beginners because it divides the different parts of a protocol in more detail, but I think the TCP/IP is better for professional use as it is simplified into 4 parts.
+
+3) Suppose Champlain College was given a Class A network ID for its network (i.e., it had 2^24 addresses to assign to computers).  Give one reason why this would be a good thing, and one reason why this might be a bad thing.
+
+A Class A ID would be useful if Champlain had a huge amount of computers it needed addresses for, but 
+
+4) Suppose a colleague came to you and said that they could not connect to a website. How might you use some or all of the network tools from this chapter to diagnose the problem?
