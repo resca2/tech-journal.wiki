@@ -121,5 +121,3 @@ I think the OSI is easier to understand for learning purposes and for beginners 
 3) Suppose Champlain College was given a Class A network ID for its network (i.e., it had 2^24 addresses to assign to computers).  Give one reason why this would be a good thing, and one reason why this might be a bad thing.
 
 A Class A ID would be useful if Champlain had a massive amount of computers it needed addresses for and would provide high connectivity, but Class A provides over 16 million addresses which would be very unnecessary for Champlain.
-
-4) Suppose a colleague came to you and said that they could not connect to a website. How might you use some or all of the network tools from this chapter to diagnose the problem?
