@@ -82,15 +82,25 @@ Networking Overview-
 - Metropolitan Area Network (MAN): Connectivity between sites in the same city. Connects between multiple LANs, uses either wireless or fiber optic cable.
 - Wide Area Network (WAN): Communication between LANs on a geographic scale. ex. two locations with connectivity that are part of a company network
 - Wireless LAN (WLAN): Wireless network consisting of an access point and some wireless devices eg. laptops, tablets. Can be short range, like Bluetooth, or wider coverage like a wireless network for a home or business. Wireless bridges can connect devices between buildings
-- Wireless WAN (WWAN):
+- Wireless WAN (WWAN): Wireless connectivity for a larger geographic area, uses mix of tech such as cellular of WiMAX
 
 Network Topologies-
+- Types- Star, Extended Star, Hierarchical, Ring, Bus, Mesh
+- Ethernet is the most common type of LAN, and is most often wired in a star.
 
 The OSI Model-
+- Open Systems Interconnect, developed by International Organization for Standardization (ISO). 
+- 7 layers, Physical, Data Link, Network, Transport, Session, Presentation, Application
+- Each layer adds information to data being sent across a network on the way down the model, then each is removed for each layer going back up the model
 
 The TCP/IP Model-
+- network protocol- a data communication language
+- Transmission Control Protocol (TCP) /Internet Protocol (IP)
+- 4 layers, Network Access (replaces layers 1-2 of the OSI), Internet (layer 3 on OSI), Transport (4), and Application (5-7)
+- Internet Layer includes devices like routers, and network includes switches, wireless bridges, hubs, cables, and connectors
 
 Network Addressing-
+- two types- 
 
 More IPv4 Addressing-
 
