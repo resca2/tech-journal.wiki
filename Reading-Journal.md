@@ -75,20 +75,23 @@ RAID levels
 10/19/23 Networking
 ----
 
-- Networking Overview-
-Personal Area Network (PAN): Personal devices; keyboard, mouse, TV, cell phone, etc.
-Local Area Network (LAN): A group of devices that share resources in a single area. ex. ethernet.
-Metropolitan Area Network (MAN): Connectivity between sites in the same city. Connects between multiple LANs, uses either wireless or fiber optic cable.
-Wide Area Network (WAN): Communication between LANs on a geographic scale. 
 
-- Network Topologies-
+Networking Overview-
+- Personal Area Network (PAN): Personal devices; keyboard, mouse, TV, cell phone, etc.
+- Local Area Network (LAN): A group of devices that share resources in a single area. ex. ethernet.
+- Metropolitan Area Network (MAN): Connectivity between sites in the same city. Connects between multiple LANs, uses either wireless or fiber optic cable.
+- Wide Area Network (WAN): Communication between LANs on a geographic scale. ex. two locations with connectivity that are part of a company network
+- Wireless LAN (WLAN): Wireless network consisting of an access point and some wireless devices eg. laptops, tablets. Can be short range, like Bluetooth, or wider coverage like a wireless network for a home or business. Wireless bridges can connect devices between buildings
+- Wireless WAN (WWAN):
 
-- The OSI Model-
+Network Topologies-
 
-- The TCP/IP Model-
+The OSI Model-
 
-- Network Addressing-
+The TCP/IP Model-
 
-- More IPv4 Addressing-
+Network Addressing-
 
-- Network Troubleshooting-
+More IPv4 Addressing-
+
+Network Troubleshooting-
