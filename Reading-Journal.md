@@ -72,4 +72,5 @@ RAID levels
 - 1+0: aka RAID 10 mirrored set and striped set combined. four hard drives minimum. has a striped set from set of mirrored drives. reads from drive quickly, writes slightly slower
 - 5: writes data to 3 or more hard drives. include parity info with data, if drive fails, data can be rebuilt from other two drives' info. reads and writes quickly
 
-
+10/19/23 Networks
+----
