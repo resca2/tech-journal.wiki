@@ -29,4 +29,6 @@ wks01 setup
 * change computer description to wks01-yourname, in this case wks01-emilie.
 * you can check that this has effectively worked by using ''whoami'' in cmd prompt.
 
+* create admin user for wsk01
+----
 * open start, and type in the search <pre>lusrmgr.msc</pre> it will only show up when you type out the entire thing.
