@@ -25,5 +25,6 @@ fw01 setup
 wks01 setup
 ----
 * bootup wks01 and sign in with default champlain credentials
-
-//hide
+* go to control panel, system and security, system, change settings.
+* change computer description to wks01-yourname, in this case wks01-emilie.
+* you can check that this has effectively worked by pinging ''whoami''
