@@ -4,11 +4,18 @@ upon adding workstation to the domain, it didnt work. had to go back to the prev
 
 users: emilie\administrator: domain admin. emilie.resca: normal user. emilie.resca-adm: domain admin
 
-mgmt- 10.0.5.10
-fw- 10.0.5.2
-ad-10.0.5.5
-wks- 10.0.5.100
+* mgmt- 10.0.5.10
+* fw- 10.0.5.2
+* ad-10.0.5.5
+* wks- 10.0.5.100
 
 Setup
 ----
 **Mgmt, ad,** and **wks** will need to be on LAN. Right click on actions in Vcenter and select **edit settings**, then under **Network Adapter 1**, switch to **LAN**. **FW** will need both **LAN and WAN**, so in edit settings select **"create new adapter"** to create your LAN connection.
+
+fw01 setup
+----
+* power on and launch fw01
+* select option 1) assign interfaces
+* 
+
