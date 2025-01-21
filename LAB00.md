@@ -22,4 +22,7 @@ fw01 setup
 
 [insert image here]
 
-
+wks01 setup
+----
+* bootup wks01 and sign in with default champlain credentials
+** hide **
