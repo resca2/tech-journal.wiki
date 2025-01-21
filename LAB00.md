@@ -16,6 +16,6 @@ Setup
 fw01 setup
 ----
 * power on and launch fw01
-* select option <pre>1) assign interfaces.</pre> we are not using VLANs. em0 for WAN and em1 for lan. continue
-* select option **2) set interface IP address**
+* select option **1) assign interfaces.** we are not using VLANs. em0 for WAN and em1 for lan. continue
+* select option **2) set interface IP address.** select 1 for WAN. <pre> 10.0.17.115 </pre> <pre>10.0.17.2</pre>
 
