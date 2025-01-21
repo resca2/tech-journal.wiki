@@ -27,4 +27,6 @@ wks01 setup
 * bootup wks01 and sign in with default champlain credentials
 * go to control panel, system and security, system, change settings.
 * change computer description to wks01-yourname, in this case wks01-emilie.
-* you can check that this has effectively worked by pinging ''whoami''
+* you can check that this has effectively worked by using ''whoami'' in cmd prompt.
+
+* open start, and type in the search <pre>lusrmgr.msc</pre> it will only show up when you type out the entire thing.
