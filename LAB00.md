@@ -18,4 +18,8 @@ fw01 setup
 * power on and launch fw01
 * select: **1) assign interfaces.** we are not using VLANs. em0 for WAN and em1 for lan. continue
 * select: **2) set interface IP address.** select 1 for WAN. for WAN IPv4: <pre> 10.0.17.115 </pre> For WAN upstream gateway: <pre>10.0.17.2</pre> No DHCP or HTTP.
+* select option 2 again, then 2 for LAN. set LAN to: <pre> 10.0.5.2 </pre>
+
+[insert image here]
+
 
