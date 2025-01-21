@@ -5,3 +5,4 @@ users: emilie\administrator: domain admin. emilie.resca: normal user. emilie.res
 mgmt- 10.0.5.10
 fw- 10.0.5.2
 ad-10.0.5.5
+wks- 10.0.5.100
