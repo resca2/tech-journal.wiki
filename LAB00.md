@@ -11,4 +11,4 @@ wks- 10.0.5.100
 
 Setup
 ----
-First part- mgmt, ad, and wks will need to be on LAN. Right click on actions in Vcenter and select **edit settings**, then under **Network Adapter 1**, switch to LAN.
+Mgmt, ad, and wks will need to be on LAN. Right click on actions in Vcenter and select **edit settings**, then under **Network Adapter 1**, switch to LAN. 
