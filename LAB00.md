@@ -33,3 +33,6 @@ create admin user for wsk01
 ----
 * open start, and type in the search <pre>lusrmgr.msc</pre> it will only show up when you type out the entire thing.
 * right click users, create new user. 
+
+[[CONSTRUCTION ZONE]]
+-----
