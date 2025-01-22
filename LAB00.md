@@ -13,7 +13,7 @@ Setup
 ----
 **Mgmt, ad,** and **wks** will need to be on LAN. Right click on actions in Vcenter and select **edit settings**, then under **Network Adapter 1**, switch to **LAN**. **FW** will need both **LAN and WAN**, so in edit settings select **"create new adapter"** to create your LAN connection.
 
-fw01 setup
+initial fw01 setup
 ----
 * power on and launch fw01
 * select: **1) assign interfaces.** we are not using VLANs. em0 for WAN and em1 for lan. continue
@@ -32,3 +32,4 @@ wks01 setup
 create admin user for wsk01
 ----
 * open start, and type in the search <pre>lusrmgr.msc</pre> it will only show up when you type out the entire thing.
+* right click users, create new user. 
