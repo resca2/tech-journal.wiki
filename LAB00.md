@@ -76,7 +76,7 @@ sconfig:
 
 Had an error here when attempting to config IP address, so I simply changed the IP via the ethernet adapter settings you can get to with the start icon in windows. ALSO, MAKE SURE YOU SIGN IN AS A DOMAIN ADMIN, NOT LOCAL ADMIN. Or else. emilie\adminstrator is your domain admin.
 
-Use start to find Server Manager. Select Manage, add Roles and Features. Select the following:
+Use start to find Server Manager. Select Manage, add Roles and Features. Select the following then complete installation:
 
 ![Capture](https://github.com/user-attachments/assets/e57f243f-c5b8-486e-9ff7-3f8886ac12ba)
 
