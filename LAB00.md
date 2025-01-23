@@ -29,10 +29,12 @@ wks01 setup
 * change computer description to wks01-yourname, in this case wks01-emilie.
 * you can check that this has effectively worked by using ''whoami'' in cmd prompt.
 
-create admin user for wsk01
-----
+create admin user for wsk01:
 * open start, and type in the search <pre>lusrmgr.msc</pre> it will only show up when you type out the entire thing.
-* right click users, create new user. 
+* right click users, create new user. (emilie.resca-loc)
+* right click your new user and go to properties, member of, then add it to administrators.
+* you can disable champuser if you like
+
 
 [UNDER CONSTRUCTION]
 -----
