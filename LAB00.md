@@ -35,6 +35,12 @@ create admin user for wsk01:
 * right click your new user and go to properties, member of, then add it to administrators.
 * you can disable champuser if you like
 
+static ip address for wks01:
+<pre>10.0.5.100</pre>
+netmask:
+<pre>255.255.255.0</pre>
+gateway & DNS (your firewall ip)
+<pre>10.0.5.2</pre>
 
 [UNDER CONSTRUCTION]
 -----
