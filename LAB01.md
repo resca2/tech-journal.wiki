@@ -21,23 +21,23 @@ Had to research the last step, but it can be restarted via systemctl as well.
 Setting Up nmon01 for Monitoring
 ----
 
-Assigned IP 10.0.5.11/24 and configured DNS settings.
-Updated the hostname to nmon01-myname.
-Ensured root SSH was disabled and managed the system via a named sudo account.
-Installed the SNMP client (snmpwalk) for querying SNMP properties.
-Installing and Testing SNMP on web01
+*Assigned IP 10.0.5.11/24 and configured DNS settings.
+*Updated the hostname to nmon01-myname.
+*Ensured root SSH was disabled and managed the system via a named sudo account.
+*Installed the SNMP client (snmpwalk) for querying SNMP properties.
+*Installing and Testing SNMP on web01
 
 Enable SNMP on web01 and configure a custom snmpd.conf.
 ----
-Installed SNMP Daemon (snmpd) on web01.
-Backed up the default /etc/snmp/snmpd.conf file.
-Created a new configuration file with the following content:
-rocommunity public
-syslocation ServerRoom
-syscontact MyName
-Enabled and started the snmpd service.
-Opened port 161/udp on the firewall permanently using ufw.
-Queried web01 from nmon01 using snmpwalk.
+*Installed SNMP Daemon (snmpd) on web01.
+*Backed up the default /etc/snmp/snmpd.conf file.
+*Created a new configuration file with the following content:
+*rocommunity public
+*syslocation ServerRoom
+*syscontact MyName
+*Enabled and started the snmpd service.
+*Opened port 161/udp on the firewall permanently using ufw.
+*Queried web01 from nmon01 using snmpwalk.
 
 
 Configuring SNMP on ad01
