@@ -1,4 +1,4 @@
-Goal: Setup a Docker Server with Ubuntu 20.04 Cloud Server (10.0.5.12)
+Goal: Setup a Docker Server on Ubuntu
 
 ----
 
