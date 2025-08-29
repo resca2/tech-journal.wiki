@@ -20,12 +20,15 @@ Disk Management utility in Windows
 **The VHD that you create in this lab will be used in next labs as well, so remember their path, so you do not repeat these steps again.
 
 Task #1 – Creating an NTFS Virtual Hard Disk (VHD) - Evidence #1
+<img width="940" height="551" alt="a" src="https://github.com/user-attachments/assets/599ea340-c35f-4586-b6aa-d51ad508f664" />
 Create a virtual hard disk as follows:
 The VHD size is 100 MB
 Call the volume as follows: YourLastName_evidence1
-<img width="940" height="551" alt="a" src="https://github.com/user-attachments/assets/599ea340-c35f-4586-b6aa-d51ad508f664" />
+<img width="470" height="518" alt="b" src="https://github.com/user-attachments/assets/d8b2ee92-4209-4b1e-a2c3-7983c6d5c72c" />
 
 Format the VHD into an NTFS file system
+<img width="439" height="315" alt="c" src="https://github.com/user-attachments/assets/2a0f0708-6a25-448b-ac8c-a627b6a41c1e" />
+
 Add some files to your VHD: images, documents, and PDFs
 
 
