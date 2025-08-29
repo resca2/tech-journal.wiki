@@ -27,14 +27,13 @@ Call the volume as follows: YourLastName_evidence1
 <img width="470" height="518" alt="b" src="https://github.com/user-attachments/assets/d8b2ee92-4209-4b1e-a2c3-7983c6d5c72c" />
 
 Format the VHD into an NTFS file system
-<img width="439" height="315" alt="c" src="https://github.com/user-attachments/assets/2a0f0708-6a25-448b-ac8c-a627b6a41c1e" />
-
 Add some files to your VHD: images, documents, and PDFs
 
 
 Task #2 – Detaching a VHD 
 Detach the VHD that you have created in task #1
 
+<img width="698" height="222" alt="e" src="https://github.com/user-attachments/assets/de9eec97-2cf3-4889-82ed-7900e9923f6a" />
 
 
 Task #3 – Creating a Virtual Hard Disk (VHD) with two volumes  - Evidence #2
