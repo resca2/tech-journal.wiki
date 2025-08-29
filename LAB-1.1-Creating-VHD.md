@@ -43,6 +43,8 @@ Initialize the disk and add a new NTFS volume (100 MB). Call the volume as follo
 Add a second volume with a FAT32 file system. Call the volume as follows: YourLastName_volume2
 Add different files to your two volumes images, documents, and PDFs
 
+<img width="505" height="565" alt="f" src="https://github.com/user-attachments/assets/33249fff-038d-40f7-9347-8f442897d3df" />
+<img width="928" height="313" alt="g" src="https://github.com/user-attachments/assets/f3d11f8e-73a6-4eff-98db-42d3c28987ad" />
 
 
 Task #4 – Attach a VHD
