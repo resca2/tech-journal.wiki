@@ -1,5 +1,5 @@
 Lab1.1
-Physical Connections were setup. Network looked like this:
+A Physical router and two switches were provided. Connections were setup through ethernet and console connecters. Network looked like this:
 
 <img width="795" height="557" alt="Mod1-PT-Rev2" src="https://github.com/user-attachments/assets/ce7fa7e1-68e0-4153-ac96-e96d98d6b5c3" />
 
