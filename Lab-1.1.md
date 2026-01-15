@@ -27,6 +27,8 @@ exit
 
 set default gateways and ip addresses on Kali VMs w/ nmtui
 
+Errors:
 
 At first we attempted to use putty on the Kali computers but we ran into errors and were not able to get it to download or run, so an external windows laptop was plugged into the console cable to edit the ethernet connections.
+
 We set up IP addresses on both the Kali workstations though ifconfig, and on the router, but forgot to set gateway ip addresses so the workstations could connect to the router but not each other. We used nmtui to edit this and it was a success.
