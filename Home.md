@@ -5,10 +5,8 @@
 * [[Net-215]]
 * [[SEC-260]]
 * [[SYS-255]]
-* [[CSI-320]]
 * [[SYS-265]]
-* [[Sec-250]]
-* [[FOR-100]]
 * [[FOR-120]]
 * [[NET330: Network Design]]
+* [[SEC350: Enterprise and Network Security Controls]]
 * * * 
