@@ -40,6 +40,7 @@ Exit and log back in to verify hostname change.
 
 <details>
 <summary>Network Configuration</summary>
+<img width="626" height="487" alt="a" src="https://github.com/user-attachments/assets/9973a3ff-db90-4740-82de-74bd384c7f2d" />
 
 **Network settings**:
 - IP: `10.0.17.29`
