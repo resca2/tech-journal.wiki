@@ -17,6 +17,9 @@ Internet
             |
             |--- 172.16.150.2/24 [FW01-LAN]
 ```
+<img width="1689" height="62" alt="Screenshot 2026-01-28 160855" src="https://github.com/user-attachments/assets/d4caa678-a460-4bbd-bb30-c13701a64754" />
+<img width="1689" height="19" alt="Screenshot 2026-01-28 160934" src="https://github.com/user-attachments/assets/880bce23-5f5d-4a94-b854-461a6cd99ca1" />
+
 
 ---
 
