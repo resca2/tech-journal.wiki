@@ -6,17 +6,17 @@ I designed a subnet for a network I then set up in packet tracer. When subnettin
 
 When configuring the network in packet tracer, it is easier to start with a bottom up configuration, beginning with the end user devices and moving up to the switches. On the edge switches, I configured a range of ethernet ports to be assigned to each VLAN. This makes things simpler when you have many ethernet ports meant for different devices on different VLANs. This is easier to do in the CLI interface than manually, using the following commands:
 
-(config) interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)
+**(config) interface range FastEthernet 0/x-y (let's you configure multiple ports at one time)**
 
-(config-if-range) switchport access vlan x (defines the vlan for all ports in the range)
+**(config-if-range) switchport access vlan x (defines the vlan for all ports in the range)**
 
 Each switch will need ethernet ports to connect to each other, generally the eth1 and eth2. These will need to be trunk ports; so that all of the necessary VLANs can pass through them. To connect the two Core switch this is done on the gigabit ethernet port and needs to include all of the defined VLANs. After full network configuration, the East Core was set up for routing. This is simplest to do in the CLI interface with the following commands, and needs to be done for every VLAN:
 
-(config)ip routing (turns on routing on multilayer switches)
+**(config)ip routing (turns on routing on multilayer switches)**
 
-(config)interface vlan 100 (brings you into vlan interface config mode)
+**(config)interface vlan 100 (brings you into vlan interface config mode)**
 
-(config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)
+**(config-if)ip address 10.25.100.1 255.255.255.0 (set the ip address of 10.25.100.1 for vlan 100 on a routing switch)**
 
 NOTE: This only needs to be set on the router-switch acting as the gateway for the vlan
 
