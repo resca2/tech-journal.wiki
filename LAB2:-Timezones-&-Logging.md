@@ -1,5 +1,31 @@
 # SEC350 Tech Journal - Lab 2: Timezones & Logging
+## Network Topology
+```
+Internet
+    |
+[10.0.17.2 - SEC350 Gateway]
+    |
+    |--- 10.0.17.29/24 [RW01] (Road Warrior)
+    |
+    |--- 10.0.17.129/24 [FW01-WAN/eth0]
+            |
+            |--- 172.16.50.2/29 [FW01-DMZ/eth1]
+            |       |
+            |       |--- 172.16.50.3/29 [WEB01]
+            |       |--- 172.16.50.5/29 [LOG01]
+            |
+            |--- 172.16.150.2/24 [FW01-LAN/eth2]
+                    |
+                    |--- 172.16.150.10/24 [MGMT01]
 
+Key Services:
+- RW01: Static route to DMZ (172.16.50.0/29) via 10.0.17.129
+- FW01: NAT (DMZ→WAN rule 10, LAN→WAN rule 20), DNS forwarding
+- WEB01: Apache httpd server, rsyslog client (forwards auth logs)
+- LOG01: Centralized rsyslog server (receives logs from all systems)
+- MGMT01: Chrome Remote Desktop for remote management
+- All systems forward logs to LOG01 (172.16.50.5:514 UDP)
+```
 ## High Precision Timestamps
 
 ### Ubuntu/Xubuntu (rw01, mgmt01)
