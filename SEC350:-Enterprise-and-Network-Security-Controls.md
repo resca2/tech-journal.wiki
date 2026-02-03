@@ -1,3 +1,5 @@
 [[LAB1]]
 
 [[LAB2: Timezones & Logging]]
+
+[[LAB3: Segmentation]]
