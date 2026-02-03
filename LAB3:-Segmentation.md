@@ -187,11 +187,6 @@ commit
 save
 ```
 
-**Why RIP?** Instead of double NAT (MGMT → LAN → WAN), RIP allows fw01 and fw-mgmt to share routing information. This means:
-- MGMT can reach WAN directly through fw01
-- Better visibility for security monitoring
-- Simpler routing topology
-
 </details>
 
 ---
@@ -271,11 +266,7 @@ To export firewall configurations without system-specific details:
 show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
 ```
 
-### fw01 Configuration
-[Link to fw01-lab03-config.txt](your-github-link-here)
-
-### fw-mgmt Configuration
-[Link to fw-mgmt-lab03-config.txt](your-github-link-here)
+### [[Firewall Config Lab3]]
 
 </details>
 
