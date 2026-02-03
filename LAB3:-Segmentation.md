@@ -79,9 +79,15 @@ In Lab 03, I segmented the network by adding a management firewall (fw-mgmt) and
 - **DNS**: 172.16.150.2
 - **Hostname**: wks01-emilie
 
-Created a named user and added to local administrators group through Computer Management.
+Created a named user and added to local administrators group through Computer Management. Accessed through settings, then network and sharing center. Shown below.
+<img width="1214" height="870" alt="tech1" src="https://github.com/user-attachments/assets/f5cf2b36-65f3-4dba-817e-d21e9c7f9d00" />
+
+To add a user in windows, use following commands:
+<img width="671" height="292" alt="tech2" src="https://github.com/user-attachments/assets/d93f5d11-64c2-42df-af35-2cab29da8fca" />
 
 </details>
+
+
 
 ---
 
@@ -133,6 +139,9 @@ set service dns forwarding allow-from 172.16.200.0/28
 
 commit
 save
+
+<img width="1140" height="687" alt="tech3" src="https://github.com/user-attachments/assets/91c6506a-9921-4acc-baff-e04e0fc2cf67" />
+
 ```
 
 **Important Note:** Use `set protocols static route 0.0.0.0/0 next-hop` for gateway configuration, not `set system gateway-address`. This matches the syntax from Lab 01.
@@ -275,7 +284,7 @@ show configuration commands | grep -v "syslog global\|ntp\|login\|console\|confi
 <details>
 <summary><b>Troubleshooting Notes</b></summary>
 
-### Common Issues
+### Issues Encountered
 
 **Problem:** mgmt02 can't reach internet
 - **Check**: fw-mgmt gateway configuration
