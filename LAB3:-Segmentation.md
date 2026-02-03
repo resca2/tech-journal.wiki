@@ -144,7 +144,7 @@ save
 
 ```
 
-**Important Note:** Use `set protocols static route 0.0.0.0/0 next-hop` for gateway configuration, not `set system gateway-address`. This matches the syntax from Lab 01.
+**Important Note:** Use `set protocols static route 0.0.0.0/0 next-hop` for gateway configuration, not `set system gateway-address`. This is from LAB1.
 
 </details>
 
