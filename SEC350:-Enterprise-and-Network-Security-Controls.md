@@ -3,3 +3,5 @@
 [[LAB2: Timezones & Logging]]
 
 [[LAB3: Segmentation]]
+
+[[LAB4.1: WAZUH]]
