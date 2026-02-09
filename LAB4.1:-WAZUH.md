@@ -52,3 +52,23 @@ You can now see the registered web01 agent on the Agents screen.
 As stated above. You can find the logs under Security Events. They will show the attempted logins.
 
 </details>
+
+---
+
+Last deliverable: 
+Wazuh agent files can be found in /var/ossec on the Wazuh workstation but will need special permission (access as root) to be accessed. The configuration of this directory is very expansive and using the tree command did not cover it as there was too much. The ossec directory contains multiple sub directories including: 
+* active-response
+* agentless
+* api
+* backup
+* bin
+* etc
+* framework
+* integrations
+* lib
+* loss
+* queue
+* stats
+* tmp
+* var
+* wodles
