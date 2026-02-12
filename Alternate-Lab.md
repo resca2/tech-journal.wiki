@@ -17,75 +17,75 @@
 
 <details>
 <summary><b>West-MLS Configuration</b></summary>
-```cisco
-enable
-configure terminal
-hostname West-MLS
-ip routing
-vlan 100
- name West-Clinic
-vlan 110
- name West-Admin
-interface vlan 100
- ip address 192.168.10.1 255.255.255.0
- no shutdown
-interface vlan 110
- ip address 192.168.11.1 255.255.255.0
- no shutdown
-interface range g1/0/1-2
- switchport trunk encapsulation dot1q
- switchport mode trunk
-exit
-copy run start
-```
+
+* enable
+* configure terminal
+* hostname West-MLS
+* ip routing
+* vlan 100
+*  name West-Clinic
+* vlan 110
+*  name West-Admin
+* interface vlan 100
+*  ip address 192.168.10.1 255.255.255.0
+*  no shutdown
+* interface vlan 110
+*  ip address 192.168.11.1 255.255.255.0
+*  no shutdown
+* interface range g1/0/1-2
+*  switchport trunk encapsulation dot1q
+*  switchport mode trunk
+* exit
+* copy run start
+
 
 </details>
 
 <details>
 <summary><b>North-West-Wing-Switch Configuration</b></summary>
-```cisco
-enable
-configure terminal
-hostname North-West-Wing-SW
-vlan 100
- name West-Clinic
-vlan 110
- name West-Admin
-interface f0/1
- switchport mode access
- switchport access vlan 100
-interface f0/2
- switchport mode access
- switchport access vlan 110
-interface g0/1
- switchport mode trunk
-exit
-copy run start
-```
+
+* enable
+* configure terminal
+* hostname North-West-Wing-SW
+* vlan 100
+*  name West-Clinic
+* vlan 110
+*  name West-Admin
+* interface f0/1
+*  switchport mode access
+*  switchport access vlan 100
+* interface f0/2
+*  switchport mode access
+*  switchport access vlan 110
+* interface g0/1
+*  switchport mode trunk
+* exit
+* copy run start
+
 
 </details>
 
 <details>
 <summary><b>South-West-Wing-Switch Configuration</b></summary>
-```cisco
-enable
-configure terminal
-hostname South-West-Wing-SW
-vlan 100
- name West-Clinic
-vlan 110
- name West-Admin
-interface f0/1
- switchport mode access
- switchport access vlan 100
-interface f0/2
- switchport mode access
- switchport access vlan 110
-interface g0/1
- switchport mode trunk
-exit
-copy run start
-```
+
+* enable
+* configure terminal
+* hostname South-West-Wing-SW
+* vlan 100
+*  name West-Clinic
+* vlan 110
+*  name West-Admin
+* interface f0/1
+*  switchport mode access
+*  switchport access vlan 100
+* interface f0/2
+*  switchport mode access
+*  switchport access vlan 110
+* interface g0/1
+*  switchport mode trunk
+* exit
+* copy run start
+
 
 </details>
 
@@ -108,75 +108,75 @@ copy run start
 
 <details>
 <summary><b>Central-MLS Configuration</b></summary>
-```cisco
-enable
-configure terminal
-hostname Central-MLS
-ip routing
-vlan 200
- name Central-Clinic
-vlan 210
- name Central-Admin
-interface vlan 200
- ip address 192.168.20.1 255.255.255.0
- no shutdown
-interface vlan 210
- ip address 192.168.21.1 255.255.255.0
- no shutdown
-interface range g1/0/1-2
- switchport trunk encapsulation dot1q
- switchport mode trunk
-exit
-copy run start
-```
+
+* enable
+* configure terminal
+* hostname Central-MLS
+* ip routing
+* vlan 200
+*  name Central-Clinic
+* vlan 210
+*  name Central-Admin
+* interface vlan 200
+*  ip address 192.168.20.1 255.255.255.0
+*  no shutdown
+* interface vlan 210
+*  ip address 192.168.21.1 255.255.255.0
+*  no shutdown
+* interface range g1/0/1-2
+*  switchport trunk encapsulation dot1q
+*  switchport mode trunk
+* exit
+* copy run start
+
 
 </details>
 
 <details>
 <summary><b>North-Central-Wing-Switch Configuration</b></summary>
-```cisco
-enable
-configure terminal
-hostname North-Central-Wing-SW
-vlan 200
- name Central-Clinic
-vlan 210
- name Central-Admin
-interface f0/1
- switchport mode access
- switchport access vlan 200
-interface f0/2
- switchport mode access
- switchport access vlan 210
-interface g0/1
- switchport mode trunk
-exit
-copy run start
-```
+
+* enable
+* configure terminal
+* hostname North-Central-Wing-SW
+* vlan 200
+*  name Central-Clinic
+* vlan 210
+*  name Central-Admin
+* interface f0/1
+*  switchport mode access
+*  switchport access vlan 200
+* interface f0/2
+*  switchport mode access
+*  switchport access vlan 210
+* interface g0/1
+*  switchport mode trunk
+* exit
+* copy run start
+
 
 </details>
 
 <details>
 <summary><b>South-Central-Wing-Switch Configuration</b></summary>
-```cisco
-enable
-configure terminal
-hostname South-Central-Wing-SW
-vlan 200
- name Central-Clinic
-vlan 210
- name Central-Admin
-interface f0/1
- switchport mode access
- switchport access vlan 200
-interface f0/2
- switchport mode access
- switchport access vlan 210
-interface g0/1
- switchport mode trunk
-exit
-copy run start
-```
+
+* enable
+* configure terminal
+* hostname South-Central-Wing-SW
+* vlan 200
+*  name Central-Clinic
+* vlan 210
+*  name Central-Admin
+* interface f0/1
+*  switchport mode access
+*  switchport access vlan 200
+* interface f0/2
+*  switchport mode access
+*  switchport access vlan 210
+* interface g0/1
+*  switchport mode trunk
+* exit
+* copy run start
+
 
 </details>
 
@@ -199,75 +199,75 @@ copy run start
 
 <details>
 <summary><b>East-MLS Configuration</b></summary>
-```cisco
-enable
-configure terminal
-hostname East-MLS
-ip routing
-vlan 300
- name East-Clinic
-vlan 310
- name East-Admin
-interface vlan 300
- ip address 192.168.30.1 255.255.255.0
- no shutdown
-interface vlan 310
- ip address 192.168.31.1 255.255.255.0
- no shutdown
-interface range g1/0/1-2
- switchport trunk encapsulation dot1q
- switchport mode trunk
-exit
-copy run start
-```
+
+* enable
+* configure terminal
+* hostname East-MLS
+* ip routing
+* vlan 300
+*  name East-Clinic
+* vlan 310
+*  name East-Admin
+* interface vlan 300
+*  ip address 192.168.30.1 255.255.255.0
+*  no shutdown
+* interface vlan 310
+*  ip address 192.168.31.1 255.255.255.0
+*  no shutdown
+* interface range g1/0/1-2
+*  switchport trunk encapsulation dot1q
+*  switchport mode trunk
+* exit
+* copy run start
+
 
 </details>
 
 <details>
 <summary><b>North-East-Wing-Switch Configuration</b></summary>
-```cisco
-enable
-configure terminal
-hostname North-East-Wing-SW
-vlan 300
- name East-Clinic
-vlan 310
- name East-Admin
-interface f0/1
- switchport mode access
- switchport access vlan 300
-interface f0/2
- switchport mode access
- switchport access vlan 310
-interface g0/1
- switchport mode trunk
-exit
-copy run start
-```
+
+* enable
+* configure terminal
+* hostname North-East-Wing-SW
+* vlan 300
+*  name East-Clinic
+* vlan 310
+*  name East-Admin
+* interface f0/1
+*  switchport mode access
+*  switchport access vlan 300
+* interface f0/2
+*  switchport mode access
+*  switchport access vlan 310
+* interface g0/1
+*  switchport mode trunk
+* exit
+* copy run start
+
 
 </details>
 
 <details>
 <summary><b>South-East-Wing-Switch Configuration</b></summary>
-```cisco
-enable
-configure terminal
-hostname South-East-Wing-SW
-vlan 300
- name East-Clinic
-vlan 310
- name East-Admin
-interface f0/1
- switchport mode access
- switchport access vlan 300
-interface f0/2
- switchport mode access
- switchport access vlan 310
-interface g0/1
- switchport mode trunk
-exit
-copy run start
-```
+
+* enable
+* configure terminal
+* hostname South-East-Wing-SW
+* vlan 300
+*  name East-Clinic
+* vlan 310
+*  name East-Admin
+* interface f0/1
+*  switchport mode access
+*  switchport access vlan 300
+* interface f0/2
+*  switchport mode access
+*  switchport access vlan 310
+* interface g0/1
+*  switchport mode trunk
+* exit
+* copy run start
+
 
 </details>
 
