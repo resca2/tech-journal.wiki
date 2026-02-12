@@ -5,3 +5,5 @@
 [[Lab 3-2 and 3-3: DHCP]]
 
 [[Alternate Lab]]
+
+[[Lab 5-1: Small Enterprise]]
