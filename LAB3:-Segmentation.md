@@ -140,9 +140,10 @@ set service dns forwarding allow-from 172.16.200.0/28
 commit
 save
 
-<img width="1140" height="687" alt="tech3" src="https://github.com/user-attachments/assets/91c6506a-9921-4acc-baff-e04e0fc2cf67" />
+
 
 ```
+<img width="1140" height="687" alt="tech3" src="https://github.com/user-attachments/assets/91c6506a-9921-4acc-baff-e04e0fc2cf67" />
 
 **Important Note:** Use `set protocols static route 0.0.0.0/0 next-hop` for gateway configuration, not `set system gateway-address`. This is from LAB1.
 
