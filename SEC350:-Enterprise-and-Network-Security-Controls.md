@@ -5,3 +5,5 @@
 [[LAB3: Segmentation]]
 
 [[LAB4.1: WAZUH]]
+
+[[LAB4.2: Network Firewalls]]
