@@ -152,7 +152,7 @@ switchport access vlan 20
 interface range fa0/12-17
 switchport mode access
 switchport access vlan 30
-```
+
 
 ---
 
