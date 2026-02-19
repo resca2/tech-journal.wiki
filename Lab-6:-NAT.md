@@ -60,4 +60,4 @@ R1(config)#ip nat inside source static 10.0.0.2 50.0.0.1
 ```
 PCs are now able to ping the webserver and access the webpage at 50.0.0.1
 
-</details
+</details>
