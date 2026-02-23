@@ -7,3 +7,5 @@
 [[LAB4.1: WAZUH]]
 
 [[LAB4.2: Network Firewalls]]
+
+[[LAB5: Wazuh WAF]]
