@@ -9,3 +9,5 @@
 [[Lab 5-1: Small Enterprise]]
 
 [[Lab 6: NAT]]
+
+[[Lab 7: Hardware Lab]]
