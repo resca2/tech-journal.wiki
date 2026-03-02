@@ -9,3 +9,5 @@
 [[LAB4.2: Network Firewalls]]
 
 [[LAB5: Wazuh WAF]]
+
+[[LAB6: Port Forwarding]]
