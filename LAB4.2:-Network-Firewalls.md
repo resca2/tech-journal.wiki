@@ -23,6 +23,7 @@ Before starting, verify:
 
 <details>
 <summary>Create Firewall Zones</summary>
+
 ```bash
 configure
 set firewall zone WAN
