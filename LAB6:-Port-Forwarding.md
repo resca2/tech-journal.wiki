@@ -202,3 +202,15 @@ sudo WAZUH_MANAGER='172.16.200.10' dpkg -i /tmp/wazuh-agent_*.deb
 sudo systemctl enable wazuh-agent
 sudo systemctl start wazuh-agent
 ```
+
+##  Reflection
+
+This lab introduced two important security concepts: port forwarding and jump boxes. 
+
+Removing the static route from rw01 and replacing it with NAT destination rules was a good reminder of how network segmentation should work — internal network structure shouldn't be visible or directly routable from the WAN. Port forwarding lets us expose only specific services while keeping the DMZ topology hidden.
+
+Setting up the jump box was the most involved part of the lab. Getting passwordless SSH working required careful attention to file permissions on `.ssh/authorized_keys` — wrong permissions will silently break key authentication. The trickiest issue was fw01 intercepting the SSH port forward with its own SSH service. Restricting `listen-address` to the LAN interface (`172.16.150.2`) fixed this, which was a good lesson in how firewall rule order and service binding interact in unexpected ways.
+
+Installing the Wazuh agent on jump without opening DMZ-to-WAN traffic was a good exercise in thinking creatively about network constraints — pulling the package to mgmt01 and SCP-ing it over to jump is a practical pattern you'd use in real restricted environments.
+
+Overall this lab reinforced the principle of least privilege: external users get a locked-down passwordless account on jump with no sudo access, while internal admins use a separate named sudo account. The jump box acts as a controlled chokepoint rather than a wide-open door into the DMZ.
