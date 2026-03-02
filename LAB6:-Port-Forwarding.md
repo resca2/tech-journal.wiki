@@ -1,0 +1,135 @@
+# Lab 6 — Port Forwarding
+
+---
+
+## 1 — Remove Static Route from rw01
+
+sudo ip route del 172.16.50.0/29
+
+```
+configure
+set nat destination rule 10 description "Port Forward HTTP to web01"
+set nat destination rule 10 inbound-interface name eth0
+set nat destination rule 10 destination port 80
+set nat destination rule 10 protocol tcp
+set nat destination rule 10 translation address 172.16.50.3
+set nat destination rule 10 translation port 80
+commit
+save
+```
+
+## 2 Jump Box Config
+
+
+Set IP via netplan or nmtui: 172.16.50.4/29, GW 172.16.50.2
+
+```
+sudo hostnamectl set-hostname jump-emilie
+sudo useradd -m -G sudo emilie
+sudo passwd emilie
+```
+
+On fw01 — restrict SSH to LAN only:
+
+```
+configure
+set service ssh listen-address 172.16.150.2
+commit
+save
+```
+
+On fw01 — port forward TCP/22 → jump:
+```
+configure
+set nat destination rule 20 description "Port Forward SSH to jump"
+set nat destination rule 20 inbound-interface name eth0
+set nat destination rule 20 destination port 22
+set nat destination rule 20 protocol tcp
+set nat destination rule 20 translation address 172.16.50.4
+set nat destination rule 20 translation port 22
+commit
+save
+```
+
+On fw01 — allow SSH in WAN-to-DMZ:
+```
+configure
+set firewall ipv4 name WAN-to-DMZ rule 20 description "Allow SSH to jump"
+set firewall ipv4 name WAN-to-DMZ rule 20 action accept
+set firewall ipv4 name WAN-to-DMZ rule 20 destination address 172.16.50.4
+set firewall ipv4 name WAN-to-DMZ rule 20 destination port 22
+set firewall ipv4 name WAN-to-DMZ rule 20 protocol tcp
+commit
+save
+```
+
+On fw01 — allow SSH from LAN-to-DMZ (mgmt01):
+
+> Should already exist from Lab 4.2. If not:
+
+```
+set firewall ipv4 name LAN-to-DMZ rule 20 action accept
+set firewall ipv4 name LAN-to-DMZ rule 20 source address 172.16.150.10
+set firewall ipv4 name LAN-to-DMZ rule 20 destination port 22
+set firewall ipv4 name LAN-to-DMZ rule 20 protocol tcp
+commit
+save
+```
+
+## 3 - Passwordless SSH from rw01 to jump
+
+On rw01:
+bashssh-keygen -t ed25519 -f ~/.ssh/jump_key -C "rw01-to-jump" 
+# Enter a passphrase when prompted ("change")
+
+Create passwordless user on jump (from mgmt01 or console):
+
+```
+bashsudo useradd -m emi-jump
+sudo passwd -d emi-jump        # removes password
+sudo usermod -L emi-jump       # lock password login (key only)
+sudo mkdir -p /home/emi-jump/.ssh
+sudo chmod 700 /home/emi-jump/.ssh
+
+```
+
+Copy public key to mgmt01, then to jump:
+
+* On rw01 — host the key temporarily:
+
+cd ~/.ssh
+
+python3 -m http.server 8080
+
+* On mgmt01 — download it:
+
+wget http://<rw01-IP>:8080/jump_key.pub -O /tmp/jump_key.pub
+
+* On mgmt01 — push to jump:
+
+scp /tmp/jump_key.pub emilie@172.16.50.4:/tmp/
+
+* On jump — place it:
+
+cat /tmp/jump_key.pub >> /home/emi-jump/.ssh/authorized_keys
+
+sudo chmod 600 /home/emi-jump/.ssh/authorized_keys
+
+* Kill the HTTP server on rw01 when done (Ctrl+C)
+
+## 5 - Setup Wazuh Agent on jump
+
+On mgmt01, download the deb package:
+
+```
+curl -O https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.x.x_amd64.deb
+scp wazuh-agent_*.deb emilie@172.16.50.4:/tmp/
+```
+
+On jump: 
+
+```
+sudo WAZUH_MANAGER='172.16.200.10' dpkg -i /tmp/wazuh-agent_*.deb
+sudo systemctl enable wazuh-agent
+sudo systemctl start wazuh-agent
+```
