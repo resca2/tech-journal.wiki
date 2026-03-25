@@ -11,3 +11,5 @@
 [[Lab 6: NAT]]
 
 [[Lab 7: Hardware Lab]]
+
+[[Lab 8: OSPF Packet Tracer Activity]]
