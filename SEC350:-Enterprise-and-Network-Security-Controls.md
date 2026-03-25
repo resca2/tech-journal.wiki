@@ -11,3 +11,5 @@
 [[LAB5: Wazuh WAF]]
 
 [[LAB6: Port Forwarding]]
+
+[[edge01‐firewallconfig]]
