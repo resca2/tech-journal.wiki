@@ -77,8 +77,8 @@ exit
 ```
 ! BGP Configuration
 router bgp 1010
- ! Peer with BTV-Router (Foster 202 Co, AS 65000)
- neighbor 192.168.2.2 remote-as 65000
+ ! Peer with BTV-Router (Foster 202 Co, AS 3033)
+ neighbor 192.168.2.2 remote-as 3033
 
  ! Peer with Pacific ISP (AS 2054)
  neighbor 192.168.1.2 remote-as 2054
