@@ -100,11 +100,15 @@ interface Serial0/0/0
  ip address 192.168.1.2 255.255.255.252
  no shutdown
 
-! Interface toward Partner Network (192.168.3.0/30 or 192.168.4.0/30)
+! Interface toward Partner Network (192.168.3.0/30)
 interface Serial0/0/1
  ip address 192.168.3.1 255.255.255.252
  no shutdown
 
+! Interface toward Customer Network (192.168.4.0/30)
+interface Serial0/0/1
+ ip address 192.168.4.2 255.255.255.252
+ no shutdown
 exit
 
 ! BGP Configuration
@@ -112,8 +116,11 @@ router bgp 2054
  ! Peer with Vermont ISP (AS 1010)
  neighbor 192.168.1.1 remote-as 1010
 
- ! Peer with Partner Network (adjust AS number per diagram)
- neighbor 192.168.3.2 remote-as [Partner_AS]
+ ! Peer with Partner Network (AS 34908)
+ neighbor 192.168.3.2 remote-as 34908
+
+ ! Peer with Customer Network (AS 5132)
+ neighbor 192.168.4.2 remote-as 5132
 
  ! Advertise Pacific ISP link networks
  network 192.168.3.0 mask 255.255.255.252
