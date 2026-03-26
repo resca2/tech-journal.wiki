@@ -13,61 +13,8 @@
                                      10.X.1.0/29                              10.X.40.0/24
                                              |                                        |
                                       [Border-Router]                          [West PC]
-</code></pre>
-<blockquote>
-<p><strong>Note:</strong> Replace <code>X</code> with your birthdate number throughout the lab.</p>
-</blockquote>
-<hr>
-<h2>Part 1 — Basic Network Setup</h2>
-<h3>Step 1: Save the File</h3>
-<p>Open the provided <code>.pkt</code> file and <strong>immediately save it with your name</strong> at the front of the filename. This triggers Packet Tracer's auto-save.</p>
-<pre><code>File → Save As → YourName-NET-330-Lab-OSPF.pkt
-</code></pre>
-<hr>
-<h3>Step 2: Set Router Hostnames</h3>
-<p>Every router needs a hostname that includes your name — this proves the file is your own work in screenshots.</p>
-<p>Click a router → go to the <strong>CLI tab</strong> → enter the following:</p>
-<pre><code class="language-cisco">enable
-configure terminal
-hostname YourName-EastRouter
-</code></pre>
-<p>Repeat for all four routers, using descriptive names:</p>
-
-Router | Example Hostname
--- | --
-East Router | YourName-EastRouter
-DataCenter Router | YourName-DataCenterRouter
-West Router | YourName-WestRouter
-Border Router | YourName-BorderRouter
 
 
-<hr>
-<h2>Troubleshooting Tips</h2>
-<p><strong>OSPF neighbors not forming?</strong></p>
-<ul>
-<li>Verify both interfaces on a shared link are <code>up/up</code> (<code>show ip interface brief</code>)</li>
-<li>Confirm both routers have the correct IP/mask on their shared subnet</li>
-<li>Make sure <code>network</code> statements in OSPF actually match the interface IPs</li>
-</ul>
-<p><strong>Routes missing from routing table?</strong></p>
-<ul>
-<li>Double-check wildcard masks in your <code>network</code> commands</li>
-<li>Run <code>show ip ospf neighbor</code> — if no neighbors, routes won't populate</li>
-</ul>
-<p><strong>Ping failing even with correct routes?</strong></p>
-<ul>
-<li>Check the default gateway is set correctly on both PCs</li>
-<li>Verify <code>no shutdown</code> was run on every router interface</li>
-<li>Use <code>ping</code> from router CLI to isolate which hop is failing</li>
-</ul>
-<hr>
-<p><em>Lab completed as part of NET-330 Networking coursework.</em></p></body></html><!--EndFragment-->
-</body>
-</html># Tech Journal — Lab 8-1: OSPF Configuration in Cisco Packet Tracer
-
-> **Course:** NET-330 | **Lab:** 8-1 | **Topic:** OSPF (Open Shortest Path First)
-
----
 
 ## Table of Contents
 
@@ -109,49 +56,11 @@ The network consists of **4 routers**: a Border Router, a DataCenter Router, an 
                                       [Border-Router]                          [West PC]
 ```
 
-> **Note:** Replace `X` with your birthdate number throughout the lab.
+----
 
----
+###  Assign IPs to Router Interfaces
 
-## Part 1 — Basic Network Setup
-
-### Step 1: Save the File
-
-Open the provided `.pkt` file and **immediately save it with your name** at the front of the filename. This triggers Packet Tracer's auto-save.
-
-```
-File → Save As → YourName-NET-330-Lab-OSPF.pkt
-```
-
----
-
-### Step 2: Set Router Hostnames
-
-Every router needs a hostname that includes your name — this proves the file is your own work in screenshots.
-
-Click a router → go to the **CLI tab** → enter the following:
-
-```cisco
-enable
-configure terminal
-hostname YourName-EastRouter
-```
-
-Repeat for all four routers, using descriptive names:
-
-| Router | Example Hostname |
-|---|---|
-| East Router | `YourName-EastRouter` |
-| DataCenter Router | `YourName-DataCenterRouter` |
-| West Router | `YourName-WestRouter` |
-| Border Router | `YourName-BorderRouter` |
-
-
----
-
-### Step 3: Assign IPs to Router Interfaces
-
-Each router interface needs an IP address matching the subnet it belongs to. Use the addressing table below (substitute your `X`):
+Each router interface needs an IP address matching the subnet it belongs to. Use the addressing table below :
 
 | Network | Address | Mask | Gateway Router IP | Other Router IP |
 |---|---|---|---|---|
@@ -173,54 +82,10 @@ no shutdown
 exit
 ```
 
-**Example — East Router (full config):**
-
-```cisco
-enable
-configure terminal
-
-! LAN-facing interface (toward East PC)
-interface g0/0
-ip address 10.X.20.1 255.255.255.0
-no shutdown
-exit
-
-! WAN-facing interface (toward DataCenter Router)
-interface g0/1
-ip address 10.X.1.21 255.255.255.252
-no shutdown
-exit
-```
-
-**Example — DataCenter Router (full config):**
-
-```cisco
-enable
-configure terminal
-
-! Interface toward East Router
-interface g0/0
-ip address 10.X.1.22 255.255.255.252
-no shutdown
-exit
-
-! Interface toward West Router
-interface g0/1
-ip address 10.X.1.33 255.255.255.252
-no shutdown
-exit
-
-! Interface toward Border Router
-interface g0/2
-ip address 10.X.1.2 255.255.255.248
-no shutdown
-exit
-```
-
 
 ---
 
-### Step 4: Assign IPs to End Devices
+###  Assign IPs to End Devices
 
 Click each PC → **Desktop tab** → **IP Configuration**:
 
@@ -241,7 +106,7 @@ Default Gateway: 10.X.40.1
 
 ---
 
-## Part 2 — OSPF Configuration
+## OSPF Configuration
 
 ### What is OSPF?
 
@@ -257,9 +122,8 @@ The key benefit: if any link goes down, OSPF automatically **recalculates** and 
 
 ---
 
-### Step 5: Configure OSPF on Each Router
+### Configure OSPF on Each Router
 
-**Before you start — understand wildcard masks:**
 
 Wildcard masks are the **inverse** of subnet masks (subtract each octet from 255). OSPF uses wildcard masks in the `network` command.
 
