@@ -13,3 +13,5 @@
 [[Lab 7: Hardware Lab]]
 
 [[Lab 8: OSPF Packet Tracer Activity]]
+
+[[Lab 9-1 9-2: OSPF and BGP]]
