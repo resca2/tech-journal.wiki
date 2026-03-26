@@ -60,7 +60,7 @@ BGP configuration requires naming all neighboring routers as the correct BGP num
 ### BTV-Router
 ```
 
-router bgp 65000
+router bgp 3033
  ! --- Identify BGP Peers ---
  neighbor 192.168.2.1 remote-as 1010        ! Vermont ISP peer
 
