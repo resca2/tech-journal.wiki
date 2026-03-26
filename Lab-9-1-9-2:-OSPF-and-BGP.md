@@ -55,7 +55,7 @@ interface Serial0/0/1
 exit
 ```
 
-BGP configuration requires naming all neighboring routers as the correct BGP number shown in the image and advertising each network it is directly connected to.
+BGP configuration requires naming all neighboring routers as the correct BGP number shown in the image and advertising each network it is directly connected to. Use **show run** to verify correct config of bgp.
 
 ### BTV-Router
 ```
