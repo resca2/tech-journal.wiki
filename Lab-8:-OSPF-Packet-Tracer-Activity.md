@@ -1,6 +1,6 @@
 
 <h2>Lab Overview</h2>
-<p>In this lab, I configured a multi-router network in Cisco Packet Tracer and enabled <strong>OSPF (Open Shortest Path First)</strong> as the dynamic routing protocol. The goal was to allow an <strong>East PC</strong> and a <strong>West PC</strong> — sitting on completely different subnets — to communicate with each other by having all routers automatically share their routing information via OSPF.</p>
+<p>In this lab, I configured a multi-router network in Cisco Packet Tracer and enabled <strong>OSPF (Open Shortest Path First)</strong> as the dynamic routing protocol. The goal was to allow an <strong>East PC</strong> and a <strong>West PC</strong>, sitting on completely different subnets, to communicate with each other by having all routers automatically share their routing information via OSPF.</p>
 <p>The network consists of <strong>4 routers</strong>: a Border Router, a DataCenter Router, an East Router, and a West Router, connected through a series of point-to-point (<code>/30</code>) and LAN (<code>/24</code>) subnets.</p>
 <hr>
 <h2>Network Topology</h2>
