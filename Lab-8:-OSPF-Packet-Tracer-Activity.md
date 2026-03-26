@@ -16,21 +16,6 @@
 
 </pre></code>
 
-## Table of Contents
-
-- [[Lab Overview](https://claude.ai/new?incognito#lab-overview)](#lab-overview)
-- [[Network Topology](https://claude.ai/new?incognito#network-topology)](#network-topology)
-- [[Part 1 — Basic Network Setup](https://claude.ai/new?incognito#part-1--basic-network-setup)](#part-1--basic-network-setup)
-  - [[Step 1: Save the File](https://claude.ai/new?incognito#step-1-save-the-file)](#step-1-save-the-file)
-  - [[Step 2: Set Router Hostnames](https://claude.ai/new?incognito#step-2-set-router-hostnames)](#step-2-set-router-hostnames)
-  - [[Step 3: Assign IPs to Router Interfaces](https://claude.ai/new?incognito#step-3-assign-ips-to-router-interfaces)](#step-3-assign-ips-to-router-interfaces)
-  - [[Step 4: Assign IPs to End Devices](https://claude.ai/new?incognito#step-4-assign-ips-to-end-devices)](#step-4-assign-ips-to-end-devices)
-- [[Part 2 — OSPF Configuration](https://claude.ai/new?incognito#part-2--ospf-configuration)](#part-2--ospf-configuration)
-  - [[What is OSPF?](https://claude.ai/new?incognito#what-is-ospf)](#what-is-ospf)
-  - [[Step 5: Configure OSPF on Each Router](https://claude.ai/new?incognito#step-5-configure-ospf-on-each-router)](#step-5-configure-ospf-on-each-router)
-  - [[Step 6: Verify OSPF and Connectivity](https://claude.ai/new?incognito#step-6-verify-ospf-and-connectivity)](#step-6-verify-ospf-and-connectivity)
-- [[Key Concepts & Takeaways](https://claude.ai/new?incognito#key-concepts--takeaways)](#key-concepts--takeaways)
-- [[Troubleshooting Tips](https://claude.ai/new?incognito#troubleshooting-tips)](#troubleshooting-tips)
 
 ---
 
