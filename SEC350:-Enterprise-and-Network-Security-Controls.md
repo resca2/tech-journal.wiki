@@ -13,3 +13,5 @@
 [[LAB6: Port Forwarding]]
 
 [[edge01‐firewallconfig]]
+
+[[LAB10: AD and Windows Logging]]
