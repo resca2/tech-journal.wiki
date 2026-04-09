@@ -16,4 +16,6 @@
 
 [[Lab 9-1 9-2: OSPF and BGP]]
 
+[[Lab 12-1 IPV6 Packet Tracer]]
+
 [[LAB 11-1: Access-Lists]]
